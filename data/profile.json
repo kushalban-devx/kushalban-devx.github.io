@@ -1,0 +1,162 @@
+{
+  "sample_data": true,
+  "coming_soon": {
+    "enabled": true,
+    "text": "🚧 Coming soon: this website is under construction. Everything shown here is sample data."
+  },
+
+  "name": "Jordan Sample",
+  "handle": "example-user",
+  "title": "Software Developer",
+  "tagline": "I build useful things and ship them, one project at a time.",
+  "location": "Sample City, Country",
+  "email": "hello@example.com",
+  "summary": "Developer who enjoys building tools, learning new technologies and sharing the results as small, working projects. I care about clear code, honest measurements and good documentation.",
+
+  "links": {
+    "github": "https://github.com/example-user"
+  },
+  "resume": "assets/Resume_Sample.pdf",
+
+  "skills": [
+    { "group": "Languages",  "items": ["Python", "JavaScript", "TypeScript", "SQL", "HTML & CSS"] },
+    { "group": "Frameworks & libraries", "items": ["Flask", "React", "Node.js", "PyTorch"] },
+    { "group": "Tools",      "items": ["Git & GitHub", "Docker", "SQLite", "PostgreSQL", "Linux"] },
+    { "group": "Practices",  "items": ["Testing", "Code review", "Documentation", "Benchmarking"] }
+  ],
+
+  "experience": [
+    {
+      "role": "Software Developer",
+      "org": "Example Tech Co.",
+      "period": "2025 - Present",
+      "bullets": [
+        "Built and maintained internal web tools used by a team of ten.",
+        "Compared several approaches to a performance problem and reported which one worked best.",
+        "Wrote short guides so teammates could run and extend the tools themselves."
+      ]
+    },
+    {
+      "role": "Junior Developer",
+      "org": "Acme Digital (sample)",
+      "period": "2024 - 2025",
+      "bullets": [
+        "Developed REST endpoints and small dashboards backed by PostgreSQL.",
+        "Added automated tests that cut regressions found in review."
+      ]
+    },
+    {
+      "role": "Software Development Intern",
+      "org": "Sample Labs",
+      "period": "2023 - 2024",
+      "bullets": [
+        "Developed small Flask tools and SQLite-backed dashboards.",
+        "Fixed bugs and wrote documentation for a team of five."
+      ]
+    },
+    {
+      "role": "Open-source contributor",
+      "org": "Community projects (sample)",
+      "period": "2022 - Present",
+      "bullets": [
+        "Fixed documentation issues and small bugs in public repositories."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "PDF Chunk Lab",
+      "category": "AI & Data",
+      "real": true,
+      "summary": "A local tool that shows how a PDF becomes chunks, vectors and search results, and benchmarks five chunking methods on your own questions.",
+      "tags": ["Python", "Flask", "SQLite", "Embeddings"],
+      "image": "assets/img/5-map.png",
+      "link": null,
+      "note": "Source code coming soon",
+      "case_study": true
+    },
+    {
+      "name": "This portfolio",
+      "category": "Web",
+      "real": true,
+      "summary": "A static CV site driven by one JSON file, with a dark and light theme and a résumé PDF generated from the same data.",
+      "tags": ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+      "image": null,
+      "link": null,
+      "note": "You are looking at it"
+    },
+    {
+      "name": "Weather Dashboard",
+      "category": "Web",
+      "sample": true,
+      "summary": "A small dashboard that shows the forecast for saved cities with simple charts.",
+      "tags": ["JavaScript", "API", "Charts"],
+      "image": null,
+      "link": null,
+      "note": "Sample project: replace with your own"
+    },
+    {
+      "name": "Task Tracker CLI",
+      "category": "Tools",
+      "sample": true,
+      "summary": "A command-line to-do list that stores tasks in SQLite and supports due dates and tags.",
+      "tags": ["Python", "SQLite", "CLI"],
+      "image": null,
+      "link": null,
+      "note": "Sample project: replace with your own"
+    },
+    {
+      "name": "Expense Splitter",
+      "category": "Web",
+      "sample": true,
+      "summary": "A small web app for splitting shared bills between friends and tracking who owes whom.",
+      "tags": ["React", "Node.js", "PostgreSQL"],
+      "image": null,
+      "link": null,
+      "note": "Sample project: replace with your own"
+    },
+    {
+      "name": "Log Analyzer",
+      "category": "Tools",
+      "sample": true,
+      "summary": "A script that reads server logs and reports the slowest endpoints and the most common errors.",
+      "tags": ["Python", "CLI", "Docker"],
+      "image": null,
+      "link": null,
+      "note": "Sample project: replace with your own"
+    },
+    {
+      "name": "Notes Search",
+      "category": "AI & Data",
+      "sample": true,
+      "summary": "Keyword search across a folder of markdown notes with ranked results.",
+      "tags": ["Python", "Search"],
+      "image": null,
+      "link": null,
+      "note": "Sample project: replace with your own"
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science",
+      "org": "Example University",
+      "period": "2019 - 2023"
+    },
+    {
+      "degree": "Higher Secondary, Science",
+      "org": "Sample Public School",
+      "period": "2017 - 2019"
+    }
+  ],
+
+  "certifications": [
+    { "name": "Cloud Fundamentals (sample)", "org": "Example Academy", "year": "2024" },
+    { "name": "Python for Data Analysis (sample)", "org": "Sample Online Courses", "year": "2023" }
+  ],
+
+  "contact": {
+    "text": "Full website coming soon. Contact details below are placeholders."
+  }
+}

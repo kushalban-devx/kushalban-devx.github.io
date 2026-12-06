@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio · Coming soon</title>
+<meta name="description" content="Developer CV and portfolio. Website coming soon.">
+<meta property="og:title" content="Portfolio · Coming soon">
+<meta property="og:description" content="Developer CV and portfolio: experience, skills and projects. Website coming soon.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b0a1a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%237c3aed'/><text x='50' y='68' font-size='56' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'>K</text></svg>">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<div id="ribbon" class="ribbon" hidden></div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="logo" id="navLogo">J</span> <span id="navName"></span></a>
+    <div class="links">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+    </div>
+    <div class="navtools">
+      <a class="btn small primary" id="navResume" href="#" download>Résumé ↓</a>
+      <button class="icon" id="themeBtn" aria-label="Switch light or dark theme" title="Switch theme">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="soon" id="heroSoon" hidden>🚧 Coming soon</span>
+      <span class="kicker" id="heroTitle"></span>
+      <h1 id="heroName"></h1>
+      <p class="tagline grad" id="heroTagline"></p>
+      <p class="lead" id="heroSummary"></p>
+      <div class="btns">
+        <a class="btn primary" id="heroResume" href="#" download>⬇ Download résumé (PDF)</a>
+        <a class="btn" href="#projects">View projects</a>
+        <a class="btn ghost" id="heroGithub" href="#" rel="noopener">GitHub ↗</a>
+      </div>
+      <p class="loc" id="heroLoc"></p>
+    </div>
+    <div class="avatar" aria-hidden="true"><span id="avatarLetters"></span></div>
+  </div>
+</header>
+
+<main class="wrap cv">
+  <div class="cv-main">
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="timeline" id="expList"></div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="timeline" id="eduList"></div>
+    </section>
+  </div>
+
+  <aside class="cv-side">
+    <section id="skills">
+      <h2>Skills</h2>
+      <div id="skillsList"></div>
+    </section>
+
+    <section id="certs">
+      <h2>Certifications</h2>
+      <ul class="details certs" id="certList"></ul>
+    </section>
+
+    <section id="details">
+      <h2>Details</h2>
+      <ul class="details" id="detailsList"></ul>
+    </section>
+  </aside>
+</main>
+
+<section id="projects" class="alt">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    <div class="grid g3" id="projList"></div>
+
+    <details id="caseStudy" class="case">
+      <summary>Case study: PDF Chunk Lab</summary>
+      <p class="muted">A local tool that shows how a PDF becomes chunks, vectors and search results. These are screenshots from the app.</p>
+      <div class="grid gal">
+        <figure><img data-zoom src="assets/img/1-chunks.png" alt="Document text split into colour-coded chunks" loading="lazy"><figcaption><b>Text → chunks.</b> Each coloured block is one chunk.</figcaption></figure>
+        <figure><img data-zoom src="assets/img/4-all-384.png" alt="All 384 embedding numbers of one chunk" loading="lazy"><figcaption><b>All 384 numbers</b> behind one chunk.</figcaption></figure>
+        <figure><img data-zoom src="assets/img/2-sizes.png" alt="Chunk sizes in words and tokens" loading="lazy"><figcaption><b>Chunk sizes</b> against the 512-token limit.</figcaption></figure>
+        <figure><img data-zoom src="assets/img/6-similarity.png" alt="Chunk to chunk similarity grid" loading="lazy"><figcaption><b>Similarity grid.</b> Every chunk against every other.</figcaption></figure>
+      </div>
+
+      <h3 style="margin-top:30px">Which chunking method worked best?</h3>
+      <p class="muted">One 16-page PDF, 18 questions, median of 3 timed runs. A chunk counts as correct if it contains the answer phrase.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Method</th><th>Chunks</th><th>Recall@1</th><th>Recall@3</th><th>MRR</th><th>Time</th></tr></thead>
+          <tbody>
+            <tr><td>Paragraph</td><td>239</td><td>0.56</td><td>0.89</td><td>0.72</td><td>4.0 s</td></tr>
+            <tr><td>Sentences ×3</td><td>47</td><td>0.83</td><td>0.94</td><td>0.88</td><td>2.7 s</td></tr>
+            <tr><td>Fixed 128 words</td><td>23</td><td>0.83</td><td>1.00</td><td>0.91</td><td>2.5 s</td></tr>
+            <tr><td>Fixed 256 words</td><td>12</td><td>0.83</td><td>1.00</td><td>0.92</td><td>2.6 s</td></tr>
+            <tr class="best"><td>Heading-aware</td><td>35</td><td>0.89</td><td>1.00</td><td>0.94</td><td>3.9 s</td></tr>
+            <tr><td>LumberChunker (LLM)</td><td>20</td><td>0.83</td><td>1.00</td><td>0.91</td><td>49 s</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note"><b>Read this carefully:</b> one document, and the questions were written after reading it. Paragraph chunking was clearly the worst. Heading-aware led by a single question out of 18, which is not a reliable difference. LumberChunker was about 20× slower and did not win here.</p>
+    </details>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <p id="contactText"></p>
+  <div class="btns" style="justify-content:center;margin:14px 0 22px">
+    <a class="btn primary" id="contactGithub" href="#" rel="noopener">GitHub profile ↗</a>
+    <a class="btn" id="contactResume" href="#" download>⬇ Résumé (PDF)</a>
+  </div>
+  <p id="footText"></p>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Enlarged screenshot"><img alt=""></div>
+<noscript><p style="padding:24px;text-align:center">Coming soon. This page needs JavaScript to show its content.</p></noscript>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
